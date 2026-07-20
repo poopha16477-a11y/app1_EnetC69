@@ -1,13 +1,14 @@
-import logo from './logo.svg';
-import './App.css';
-import './style.css';
-
+import React from 'react';
+import { Footer, Header } from './func-components';
+import { Content } from './func-components';
 function App() {
   
   return (
     <>
-      <h2>DeveloperThai.com</h2>
-      <div className="title">React & React Native </div>
+      <Header/>
+      <Content/>
+      <Footer/>
+      
     </>
   )
 }
