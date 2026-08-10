@@ -1,7 +1,7 @@
 import React from 'react';
-import RefsArray from './refs-array';
+import RefsStateFunc from './state-func';
 function App() {
   
-  return <RefsArray/>
+  return <RefsStateFunc/>
 }
   export default App;
